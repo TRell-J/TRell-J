@@ -9,7 +9,7 @@ business solutions. My focus: taking AI from executive slideware to working soft
 a measurable value case — and making sure governance, evaluation, and auditability are
 designed in from day one, not bolted on for the compliance review.
 
-Everything below is a working prototype you can open in your browser, not a concept deck.
+Everything below is a working prototype, not a concept deck.
 
 ---
 
@@ -20,6 +20,16 @@ Turns a backlog of AI ideas into a scored portfolio, a 90-day rollout plan, and 
 checkpoints — the artifact I'd put in front of a steering committee, made interactive.
 
 ## 🤖 AI Copilots & Applied Solutions
+
+**[Relay Support Intelligence](https://github.com/TRell-J/relay-support-intelligence)**
+Follows an employee's support question from self-service answer to support case to
+engineering issue. When the same problem keeps coming up, it groups the cases so
+engineering can fix the cause. All data is synthetic.
+
+**[Spec-Engine](https://github.com/TRell-J/spec-engine)** · [Live demo](https://spec-engine.streamlit.app)
+Turns a PRD or messy discovery notes into requirements and tasks a coding agent can build
+from. Every claim has to quote the source document, and the build fails if the quote
+isn't there.
 
 **[DiligenceAI](https://github.com/TRell-J/diligence-ai)**
 Cuts first-pass deal-document review from days to minutes: CIMs and management decks in,
